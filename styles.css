@@ -1,0 +1,44 @@
+body {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin: 0;
+  padding: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.palette {
+  border-collapse: collapse;
+}
+
+.swatch {
+  width: 70px;
+  height: 70px;
+  border: 2px solid #333;
+  cursor: pointer;
+}
+
+.swatch:hover {
+  outline: 3px solid #333;
+}
+
+.greeting {
+  margin-top: 30px;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.sidebar {
+  min-width: 150px;
+  border-left: 1px solid #ccc;
+  padding-left: 20px;
+}
+
+.history {
+  list-style: none;
+  padding: 0;
+}
+
+.history li {
+  padding: 4px 0;
+}
